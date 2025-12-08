@@ -39,15 +39,18 @@ SampleMERNwithMicroservices/
 │
 ├── backend/
 │   ├── helloService/
-│   │   ├── Dockerfile
-│   │   ├── index.js
-│   │   ├── .env
-│   │   └── package.json
-│   └── profileService/
+│       ├── Dockerfile
+│       ├── index.js
+│       ├── .env
+│       └── package.json
+│   
 │
 ├── frontend/
 │   └── Dockerfile
-│
+│       ├── index.js
+│       ├── .env
+│       └── package.json
+│   
 └── k8s/
     ├── frontend.yaml
     ├── hello-service.yaml
