@@ -25,7 +25,7 @@ Each service runs independently and communicates inside the Kubernetes cluster u
 
 ## 🛠️ Architecture Diagram
 
-```mermaid
+```
 graph TD;
 A[React Frontend] -->|Ingress| B[API Gateway / Kubernetes Ingress];
 B -->|/api/hello| C[Hello Service];
