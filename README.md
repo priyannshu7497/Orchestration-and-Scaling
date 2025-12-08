@@ -38,7 +38,7 @@ D --> E[(MongoDB)];
 SampleMERNwithMicroservices/
 │
 ├── backend/
-│   ├── helloService/
+│   |── helloService/
 │       ├── Dockerfile
 │       ├── index.js
 │       ├── .env
@@ -46,7 +46,7 @@ SampleMERNwithMicroservices/
 │   
 │
 ├── frontend/
-│   └── Dockerfile
+│   |── Dockerfile
 │       ├── index.js
 │       ├── .env
 │       └── package.json
@@ -69,7 +69,7 @@ To build & push image:
 
 docker build -t unpredictableprashant/hello-service .
 docker push unpredictableprashant/hello-service
-
+```
 ☸️ Kubernetes Deployment Steps
 ▶️ Apply all YAMLs
 
@@ -79,11 +79,17 @@ kubectl apply -f k8s/
 
 kubectl get pods
 
+(<img src="https://raw.githubusercontent.com/priyannshu7497/Orchestration-and-Scaling/main/screenshot/17.png" width="600">)
+
 ▶️ Check services
+
+(<img src="https://raw.githubusercontent.com/priyannshu7497/Orchestration-and-Scaling/main/screenshot/17.png" width="600">)
 
 kubectl get svc
 
 ▶️ Check ingress
+
+(<img src="https://raw.githubusercontent.com/priyannshu7497/Orchestration-and-Scaling/main/screenshot/24.png" width="600">)
 
 kubectl get ingress
 
@@ -110,17 +116,37 @@ http://localhost/api/profile	Profile Service
 http://localhost/health	Ingress Health Endpoint
 📸 Screenshots
 
-    Create a folder screenshots/ and add images.
+    screenshots/ and add images.
 
 Screenshot	Preview Reference
+
+(<img src="https://raw.githubusercontent.com/priyannshu7497/Orchestration-and-Scaling/main/screenshot/26.png" width="600">)
+
 Pods Running	screenshots/pods.png
+
+(<img src="https://raw.githubusercontent.com/priyannshu7497/Orchestration-and-Scaling/main/screenshot/25.png" width="600">)
+
 Services	screenshots/services.png
+
+(<img src="https://raw.githubusercontent.com/priyannshu7497/Orchestration-and-Scaling/main/screenshot/22.png" width="600">)
+
 Ingress Output	screenshots/ingress.png
+
+(<img src="https://raw.githubusercontent.com/priyannshu7497/Orchestration-and-Scaling/main/screenshot/24.png" width="600">)
+
 Frontend UI	screenshots/frontendUI.png
+
+(<img src="https://raw.githubusercontent.com/priyannshu7497/Orchestration-and-Scaling/main/screenshot/21.png" width="600">)
+
 API Output	screenshots/api_response.png
+
+(<img src="https://raw.githubusercontent.com/priyannshu7497/Orchestration-and-Scaling/main/screenshot/26.png" width="600">)
+
 🖼 Example Screenshot Embedding:
 
-![Pods Running](screenshots/pods.png)
+![Pods Running]
+
+(<img src="https://raw.githubusercontent.com/priyannshu7497/Orchestration-and-Scaling/main/screenshot/25.png" width="600">)
 
 🔧 Tech Stack
 Category	Tools & Tech
@@ -150,5 +176,5 @@ Pods can't communicate	Check Service name and port
 
 📌 Priyanshu Gupta
 
-🔗 LinkedIn: Add Your Link
+
 🐙 GitHub: Add Profile URL
