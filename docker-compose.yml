@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo
+    container_name: mongodb
+    restart: always
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  hello-service:
+    build: ./backend/helloService
+    container_name: hello-service
+    restart: always
+    ports:
+      - "5001:5001"
+    environment:
+      - MONGO_URL=mongodb://mongodb:27017/helloDB
+    depends_on:
+      - mongodb
+
+  profile-service:
+    build: ./backend/profileService
+    container_name: profile-service
+    restart: always
+    ports:
+      - "5002:5002"
+    environment:
+      - MONGO_URL=mongodb://mongodb:27017/profileDB
+    depends_on:
+      - mongodb
+
+  frontend:
+    build: ./frontend
+    container_name: frontend
+    restart: always
+    ports:
+      - "3000:3000"
+    depends_on:
+      - hello-service
+      - profile-service
+
+volumes:
+  mongo_data:
+
